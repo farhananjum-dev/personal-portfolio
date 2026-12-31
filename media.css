@@ -1,0 +1,347 @@
+/* ============================================================
+   RESPONSIVE DESIGN (MEDIA QUERIES) - MOBILE BLUR & CONTACT FIXED
+   ============================================================ */
+
+/* 1. TABLET & SMALL LAPTOPS (Screens under 992px) */
+@media screen and (max-width: 992px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .hero-text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .role-wrapper {
+        align-items: center;
+        margin: 0 auto 22px;
+    }
+
+    .hero-quote-minimal {
+        margin: 0 auto 30px;
+        text-align: left;
+    }
+
+    .hero-btns {
+        justify-content: center;
+    }
+
+    .tech-stack p {
+        text-align: center;
+    }
+
+    .tech-icons {
+        justify-content: center;
+    }
+
+    .hero-terminal-wrap {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .about-visual {
+        width: 100%;
+    }
+
+    .tech-orbit-wrap {
+        margin: 0 auto;
+    }
+
+    /* FIX: Contact section layout stacking on tablet/mobile */
+    .contact-split-container {
+        grid-template-columns: 1fr !important;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .brand-col {
+        grid-column: span 2;
+    }
+
+    .footer-bio {
+        max-width: 100%;
+    }
+}
+
+/* 2. TABLET PORTRAIT & MOBILE HAMBURGER (Screens under 768px) */
+@media screen and (max-width: 768px) {
+    body {
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .macos-terminal {
+        backdrop-filter: none !important;
+        background: #0b1329 !important;
+    }
+
+    header {
+        position: sticky;
+        top: 0;
+        padding: 15px 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgba(5, 10, 20, 0.98);
+        z-index: 1000;
+        border-bottom: 1px solid rgba(51, 65, 85, 0.4);
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgba(11, 19, 41, 0.98);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid #1e293b;
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease-in-out, padding 0.3s ease, opacity 0.3s ease;
+        opacity: 0;
+    }
+
+    nav.active {
+        max-height: 420px;
+        padding: 20px 0;
+        opacity: 1;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+    }
+
+    .nav-indicator {
+        display: none !important;
+    }
+
+    .cv-btn {
+        display: none;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 60px 5%;
+    }
+
+    #education .section-title-wrap::before {
+        font-size: clamp(38px, 11vw, 60px) !important;
+        letter-spacing: 4px !important;
+        max-width: 100vw !important;
+        overflow: hidden !important;
+    }
+
+    .git-timeline {
+        padding-left: 45px;
+    }
+
+    .git-branch-line {
+        left: 14px;
+    }
+
+    .git-commit-dot {
+        left: -45px;
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+        top: 22px;
+    }
+
+    .git-node-card {
+        padding: 18px 20px;
+    }
+
+    .about-bento-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row-dual {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .contact-split-container {
+        grid-template-columns: 1fr !important;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .contact-form-modern {
+        padding: 22px 18px;
+        width: 100%;
+    }
+
+    .modern-footer {
+        padding: 50px 6% 25px;
+        text-align: center;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-bottom: 35px;
+        text-align: center;
+    }
+
+    .footer-col {
+        align-items: center;
+    }
+
+    .footer-col-title::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .footer-bio {
+        text-align: center;
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-status-pill {
+        margin: 0 auto;
+    }
+
+    .footer-nav-grid {
+        grid-template-columns: 1fr 1fr;
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
+    .footer-nav-grid ul {
+        align-items: flex-start;
+    }
+
+    .footer-quick-contacts {
+        align-items: center;
+    }
+
+    .footer-social-links {
+        justify-content: center;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+ 
+}
+
+/* 3. SMALL MOBILE PHONES (Screens under 480px) */
+@media screen and (max-width: 480px) {
+    section {
+        padding: 60px 5% 50px;
+    }
+
+    .hero-name {
+        font-size: 34px;
+    }
+
+    .greeting {
+        font-size: 18px;
+    }
+
+    .role {
+        font-size: 14px;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .tech-icons {
+        font-size: 28px;
+        gap: 12px;
+    }
+
+    .tech-orbit-wrap {
+        width: 220px;
+        height: 220px;
+    }
+
+    .about-img-circle {
+        width: 200px;
+        height: 200px;
+    }
+
+    .orbit-glow-flare {
+        width: 210px;
+        height: 210px;
+    }
+
+    .stat-number {
+        font-size: 30px;
+    }
+
+    .project-filter-tabs {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 6px 14px;
+        font-size: 12px;
+    }
+
+    .contact-form-modern {
+        padding: 22px 18px;
+    }
+
+    .footer-nav-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        max-width: 200px;
+    }
+
+    .footer-nav-grid ul {
+        align-items: center;
+    }
+}

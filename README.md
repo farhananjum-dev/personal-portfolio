@@ -81,6 +81,7 @@ personal-portfolio/
 └── README.md             # Project documentation
 ```
 ---
+
 ## 👨‍💻 Author
 
 **Md Farhan Anjum** (`FRN`)  

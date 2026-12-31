@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farhan | Portfolio</title>
+    <!-- Browser Tab Favicon Icon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.png">
+
+    <!-- Modern Tech Fonts: Plus Jakarta Sans & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <!-- Font Awesome CDN Link for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ========================================== -->
+    <!-- 1. HEADER / NAVIGATION BAR SECTION         -->
+    <!-- ========================================== -->
+    <header>
+        <div class="logo">FA<span>.</span></div>
+
+        <!-- Mobile Hamburger Toggle Button -->
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- Navigation Menu Links -->
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="#hero" class="active"><span>Home</span></a></li>
+                <li><a href="#about"><span>About</span></a></li>
+                <li><a href="#education"><span>Education</span></a></li>
+                <li><a href="#skills"><span>Skills</span></a></li>
+                <li><a href="#certificates"><span>Certificates</span></a></li>
+                <li><a href="#projects"><span>Projects</span></a></li>
+                <li><a href="#contact"><span>Contact</span></a></li>
+            </ul>
+            <!-- Smooth Sliding Active Nav Indicator -->
+            <span class="nav-indicator" id="navIndicator"></span>
+        </nav>
+
+        <!-- Right Side Actions (Theme Switcher + Download CV) -->
+        <div class="header-actions">
+            <button id="theme-toggle" class="theme-toggle-btn" title="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="assets/Professional Modern CV Resume (Farhan).pdf" download class="cv-btn">Download CV <i
+                    class="fa-solid fa-download"></i></a>
+        </div>
+
+        <!-- Scroll Progress Bar Indicator -->
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- 2. HERO SECTION                            -->
+    <!-- ========================================== -->
+    <section id="hero" class="hero">
+        <div class="matrix-grid-bg"></div>
+
+        <div class="hero-container">
+            <!-- Left Column: Introduction & CTAs -->
+            <div class="hero-text">
+                <!-- Status Badge -->
+                <div class="hero-status-pill">
+                    <span class="status-pulse"></span>
+                    <span>LEARNING TO BUILD. BUILDING TO LEARN.</span>
+                </div>
+
+                <span class="greeting">Hi, I'm</span>
+                <h1 class="hero-name">Md Farhan <span>Anjum</span></h1>
+
+                <!-- Typing Role with Dynamic Glowing Trace Bar -->
+                <div class="role-wrapper">
+                    <h2 class="role">PROBLEM SOLVING ENTHUSIAST</h2>
+                    <div class="role-trace-line" id="roleTraceLine"></div>
+                </div>
+
+                <!-- Developer Bio Pitch -->
+                <p class="hero-description">
+                    <strong>BSc IT</strong> student at <strong>Gaya College</strong>, building my skills in
+                    <strong>Full-Stack MERN Development</strong> and
+                    <strong>Data Structures & Algorithms</strong> through
+                    <strong>Apna College Sigma 12</strong>.
+                </p>
+
+                <!-- Clean Minimal Motto (No Clunky Box) -->
+                <div class="hero-quote-minimal">
+                    <p class="quote-text">
+                        <span class="quote-highlight">Learn. Build. Improve. Repeat.</span> — turning ideas into
+                        projects and challenges into skills.
+                    </p>
+                </div>
+
+                <!-- Hero Action Buttons -->
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me <i class="fa-regular fa-envelope"></i>
+                    </a>
+                </div>
+
+                <!-- Tech Stack Showcase -->
+                <div class="tech-stack">
+                    <p>CORE ARSENAL</p>
+                    <div class="tech-icons">
+                        <i class="fa-brands fa-html5 html-icon" title="HTML5"></i>
+                        <i class="fa-brands fa-css3-alt css-icon" title="CSS3"></i>
+                        <i class="fa-brands fa-square-js js-icon" title="JavaScript"></i>
+                        <i class="fa-brands fa-react react-icon" title="React"></i>
+                        <i class="fa-brands fa-node-js" style="color: #68a063;" title="Node.js"></i>
+                        <i class="fa-brands fa-java" style="color: #e76f00;" title="Java"></i>
+                        <i class="fa-solid fa-code" style="color: #60a5fa;" title="C / C++"></i>
+                        <i class="fa-solid fa-database" style="color: #38bdf8;" title="SQL / DBMS"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Interactive macOS Developer Terminal -->
+            <div class="hero-terminal-wrap">
+                <div class="macos-terminal">
+                    <!-- Terminal Top Titlebar -->
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="t-dot t-red"></span>
+                            <span class="t-dot t-yellow"></span>
+                            <span class="t-dot t-green"></span>
+                        </div>
+                        <div class="terminal-title">
+                            <i class="fa-solid fa-terminal"></i> bash - farhananjum-dev@macbook:~
+                        </div>
+                        <div class="terminal-actions">
+                            <span class="terminal-copy-badge" id="terminalStatus"><i
+                                    class="fa-regular fa-circle-check"></i> zsh active</span>
+                        </div>
+                    </div>
+
+                    <!-- Terminal Content Body -->
+                    <div class="terminal-body" id="terminalBody">
+                        <div class="terminal-line static-line">
+                            <span class="t-prompt">farhananjum-dev:~$</span>
+                            <span class="t-cmd">whoami</span>
+                        </div>
+                        <div class="terminal-output">
+                            <span class="t-ans-val">> > Md Farhan Anjum • B.Sc IT Student • Sigma 12 • Aspiring
+                                Full-Stack Developer</span>
+                        </div>
+
+                        <div class="terminal-line static-line">
+                            <span class="t-prompt">farhananjum-dev:~$</span>
+                            <span class="t-cmd">cat skills.json</span>
+                        </div>
+                        <div class="terminal-output json-output">
+                            <span class="t-json-brace">{</span>
+                            <div class="t-json-row">
+                                <span class="t-json-key">"stack":</span>
+                                <span class="t-json-val">["React.js", "Node.js", "Express.js", "MongoDB"],</span>
+                            </div>
+                            <div class="t-json-row">
+                                <span class="t-json-key">"languages":</span>
+                                <span class="t-json-val">["C", "C++", "Java", "JavaScript (ES6+)"],</span>
+                            </div>
+                            <div class="t-json-row">
+                                <span class="t-json-key">"core_cs":</span>
+                                <span class="t-json-val">["DSA in C", "OS", "Computer Networks", "DBMS", "Linux"]</span>
+                            </div>
+                            <span class="t-json-brace">}</span>
+                        </div>
+
+                        <div class="terminal-line static-line">
+                            <span class="t-prompt">farhananjum-dev:~$</span>
+                            <span class="t-cmd">git status</span>
+                        </div>
+                        <div class="terminal-output">
+                            <span class="t-ans-success">> On branch main: verified projects synced. Ready to
+                                engineer!</span>
+                        </div>
+
+                        <!-- Dynamic Typing Active Line -->
+                        <div class="terminal-line active-line">
+                            <span class="t-prompt">farhananjum-dev:~$</span>
+                            <span class="terminal-dynamic-input" id="terminalDynamicInput"></span>
+                            <span class="terminal-cursor"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 3. ABOUT SECTION                           -->
+    <!-- ========================================== -->
+    <section id="about" class="about">
+        <div class="section-title-wrap" data-watermark="ABOUT">
+            <span class="section-pill">// 01. PROFILE OVERVIEW</span>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-container">
+
+            <!-- ABOUT VISUAL: NEON ORBITING TECH-RING      -->
+
+            <div class="about-visual">
+                <div class="tech-orbit-wrap">
+                    <!-- Rotating Dashed Cyber Ring -->
+                    <div class="orbit-ring-dashed"></div>
+                    <!-- Ambient Glow Flare -->
+                    <div class="orbit-glow-flare"></div>
+
+                    <!-- Circular Profile Image Box -->
+                    <div class="about-img-circle">
+                        <img src="assets/profileImg1.jpg" alt="Md Farhan Anjum"
+                            onerror="this.src='https://images.unsplash.com/photo-1534972195531-a756b1126975?w=500&auto=format&fit=crop&q=80'">
+                        <div class="circle-scanner-line"></div>
+                    </div>
+                </div>
+
+                <div class="status-badge">
+                    <span class="pulse-dot"></span>
+                    <span>MERN Developer | Open to Opportunities</span>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h3>Building Modern Web Experiences & Solving Problems</h3>
+                <p class="about-text">
+                    I am a <strong>BSc IT student</strong> at <strong>Gaya College</strong> and an
+                    <strong>Apna College Sigma 12 learner</strong>, focused on building my skills in
+                    <strong>Full-Stack MERN Development</strong> and
+                    <strong>Data Structures & Algorithms</strong>. I enjoy turning ideas into
+                    <strong>practical projects</strong>, solving problems through code, and continuously
+                    improving my development skills with every project I build.
+                </p>
+
+                <p class="about-quote">
+                    <i class="fa-solid fa-quote-left"></i> Learn. Build. Improve. Repeat.
+                </p>
+
+                <div class="about-bento-grid">
+                    <div class="bento-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <h4>Academic</h4>
+                            <p>B.Sc IT (2024 - 2027)</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <i class="fa-solid fa-certificate"></i>
+                        <div>
+                            <h4>Cohort</h4>
+                            <p>Apna College Sigma 12</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <i class="fa-solid fa-code-fork"></i>
+                        <div>
+                            <h4>Core Focus</h4>
+                            <p>Full-Stack MERN & DSA</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Gaya, Bihar, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-actions">
+                    <a href="#contact" class="btn btn-primary">Let's Connect <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 4. EDUCATION TIMELINE SECTION (GIT GRAPH)  -->
+    <!-- ========================================== -->
+    <section id="education" class="education">
+        <div class="section-title-wrap" data-watermark="ACADEMICS">
+            <span class="section-pill">Academic Journey</span>
+            <h2>Education & Milestones</h2>
+        </div>
+        <p class="section-subtitle">A chronological commit history of my technical education and foundational studies.
+        </p>
+
+        <div class="git-timeline">
+            <div class="git-branch-line"></div>
+
+            <div class="git-node active-branch">
+                <div class="git-commit-dot">
+                    <i class="fa-solid fa-code-commit"></i>
+                    <span class="git-pulse-ring"></span>
+                </div>
+                <div class="git-node-card">
+                    <div class="git-card-header">
+                        <div class="git-commit-meta">
+                            <span class="git-badge active-badge"><i class="fa-solid fa-circle-dot"></i> HEAD ->
+                                main</span>
+                        </div>
+                        <span class="git-timeline-date"><i class="fa-regular fa-calendar"></i> Aug 2024 - Apr
+                            2027</span>
+                    </div>
+
+                    <h3>Bachelor of Science in Information Technology (B.Sc IT)</h3>
+                    <h4><i class="fa-solid fa-building-columns"></i> Gaya College, Gaya (GCG) • Bihar</h4>
+                    <p>Pursuing B.Sc IT with a strong focus on Full-Stack MERN
+                        Development, Data Structures & Algorithms, and software
+                        development. Building practical projects while strengthening
+                        problem-solving and programming skills.</p>
+
+                    <div class="git-tags">
+                        <span><i class="fa-solid fa-tag"></i> Full-Stack MERN</span>
+                        <span><i class="fa-solid fa-tag"></i> DSA</span>
+                        <span><i class="fa-solid fa-tag"></i> Web Development</span>
+                        <span><i class="fa-solid fa-tag"></i> Programming</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="git-node">
+                <div class="git-commit-dot">
+                    <i class="fa-solid fa-code-commit"></i>
+                </div>
+                <div class="git-node-card">
+                    <div class="git-card-header">
+                        <div class="git-commit-meta">
+                            <span class="git-badge"><i class="fa-solid fa-code-branch"></i> intermediate</span>
+                        </div>
+                        <span class="git-timeline-date"><i class="fa-regular fa-calendar"></i> 2022 - 2024</span>
+                    </div>
+
+                    <h3>Higher Secondary Certificate (12th Grade)</h3>
+                    <h4><i class="fa-solid fa-school"></i> A K A High School, Andhwas, Nalanda • BSEB Board</h4>
+                    <p>Completed higher secondary education in the Science stream
+                        with Mathematics Honours, developing a strong foundation
+                        in mathematics, analytical thinking, and problem-solving..</p>
+
+                    <div class="git-tags">
+                        <span><i class="fa-solid fa-tag"></i>Analytical Thinking</span>
+                        <span><i class="fa-solid fa-tag"></i> Mathematics Honours</span>
+                        <span><i class="fa-solid fa-tag"></i> Analytical Thinking</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="git-node">
+                <div class="git-commit-dot">
+                    <i class="fa-solid fa-code-commit"></i>
+                </div>
+                <div class="git-node-card">
+                    <div class="git-card-header">
+                        <div class="git-commit-meta">
+                            <span class="git-badge"><i class="fa-solid fa-code-branch"></i> matriculation</span>
+                        </div>
+                        <span class="git-timeline-date"><i class="fa-regular fa-calendar"></i> 2022</span>
+                    </div>
+
+                    <h3>Secondary School Examination (10th Grade)</h3>
+                    <h4><i class="fa-solid fa-school"></i> A K A High School, Andhwas, Nalanda • BSEB Board</h4>
+                    <p>Completed Class 10 under BSEB, establishing a strong academic foundation and developing an early
+                        interest in technology and computer science.
+                    </p>
+
+                    <div class="git-tags">
+                        <span><i class="fa-solid fa-tag"></i>BSEB</span>
+                        <span><i class="fa-solid fa-tag"></i> Academic Foundation</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 5. SKILLS SECTION                          -->
+    <!-- ========================================== -->
+    <section id="skills" class="skills">
+        <div class="section-title-wrap" data-watermark="SKILLS">
+            <span class="section-pill">// 03. TECH ARSENAL</span>
+            <h2>My Skills</h2>
+        </div>
+        <p class="section-subtitle">Modern technologies, Sigma 12 MERN stack & core computer science fundamentals</p>
+
+        <div class="tech-cards-grid">
+            <div class="tech-card" style="--card-glow: rgba(0, 89, 156, 0.4);">
+                <div class="tech-icon-wrap" style="color: #659ad2;"><i class="fa-solid fa-file-code"></i></div>
+                <h3>C Language</h3>
+                <span class="tech-tag">Core / Logic</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(0, 68, 130, 0.4);">
+                <div class="tech-icon-wrap" style="color: #00599c;"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3>C++</h3>
+                <span class="tech-tag">OOP / DSA</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(231, 111, 0, 0.35);">
+                <div class="tech-icon-wrap" style="color: #f89820;"><i class="fa-brands fa-java"></i></div>
+                <h3>Java</h3>
+                <span class="tech-tag">OOPs & Core</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(59, 130, 246, 0.4);">
+                <div class="tech-icon-wrap" style="color: #3b82f6;"><i class="fa-solid fa-diagram-project"></i></div>
+                <h3>DSA in C</h3>
+                <span class="tech-tag">Problem Solving</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(227, 79, 38, 0.35);">
+                <div class="tech-icon-wrap" style="color: #e34f26;"><i class="fa-brands fa-html5"></i></div>
+                <h3>HTML5</h3>
+                <span class="tech-tag">Semantic Structure</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(21, 114, 182, 0.35);">
+                <div class="tech-icon-wrap" style="color: #1572b6;"><i class="fa-brands fa-css3-alt"></i></div>
+                <h3>CSS3</h3>
+                <span class="tech-tag">Design & Flex/Grid</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(247, 223, 30, 0.35);">
+                <div class="tech-icon-wrap" style="color: #f7df1e;"><i class="fa-brands fa-square-js"></i></div>
+                <h3>JavaScript</h3>
+                <span class="tech-tag">ES6+ & Async</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(97, 218, 251, 0.4);">
+                <div class="tech-icon-wrap" style="color: #61dafb;"><i class="fa-brands fa-react"></i></div>
+                <h3>React.js</h3>
+                <span class="tech-tag">Frontend Library</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(104, 160, 99, 0.35);">
+                <div class="tech-icon-wrap" style="color: #68a063;"><i class="fa-brands fa-node"></i></div>
+                <h3>Node.js</h3>
+                <span class="tech-tag">Runtime Backend</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(148, 163, 184, 0.35);">
+                <div class="tech-icon-wrap" style="color: #f1f5f9;"><i class="fa-solid fa-server"></i></div>
+                <h3>Express.js</h3>
+                <span class="tech-tag">RESTful APIs</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(71, 162, 72, 0.4);">
+                <div class="tech-icon-wrap" style="color: #47a248;"><i class="fa-solid fa-leaf"></i></div>
+                <h3>MongoDB</h3>
+                <span class="tech-tag">NoSQL Database</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(0, 117, 143, 0.35);">
+                <div class="tech-icon-wrap" style="color: #00758f;"><i class="fa-solid fa-database"></i></div>
+                <h3>SQL / MySQL</h3>
+                <span class="tech-tag">Relational DBMS</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(56, 189, 248, 0.35);">
+                <div class="tech-icon-wrap" style="color: #38bdf8;"><i class="fa-solid fa-network-wired"></i></div>
+                <h3>Computer Networks</h3>
+                <span class="tech-tag">OSI / TCP-IP</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(168, 85, 247, 0.35);">
+                <div class="tech-icon-wrap" style="color: #a855f7;"><i class="fa-solid fa-microchip"></i></div>
+                <h3>Operating Systems</h3>
+                <span class="tech-tag">Processes / Memory</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(234, 179, 8, 0.35);">
+                <div class="tech-icon-wrap" style="color: #eab308;"><i class="fa-brands fa-linux"></i></div>
+                <h3>Linux & CLI</h3>
+                <span class="tech-tag">Shell & Commands</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(240, 80, 50, 0.35);">
+                <div class="tech-icon-wrap" style="color: #f05032;"><i class="fa-brands fa-git-alt"></i></div>
+                <h3>Git & GitHub</h3>
+                <span class="tech-tag">Version Control</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(0, 122, 204, 0.35);">
+                <div class="tech-icon-wrap" style="color: #007acc;"><i class="fa-solid fa-code"></i></div>
+                <h3>VS Code</h3>
+                <span class="tech-tag">Environment</span>
+            </div>
+
+            <div class="tech-card" style="--card-glow: rgba(0, 199, 183, 0.35);">
+                <div class="tech-icon-wrap" style="color: #00c7b7;"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                <h3>Netlify</h3>
+                <span class="tech-tag">Cloud Deploy</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 6. KEY HIGHLIGHTS (STATS COUNTER)          -->
+    <!-- ========================================== -->
+    <section id="stats" class="stats-section">
+        <div class="section-title-wrap" data-watermark="METRICS">
+            <span class="section-pill">// 04. PERFORMANCE STATS</span>
+            <h2>Key Highlights</h2>
+        </div>
+        <p class="section-subtitle">Real metrics reflecting my technical discipline and consistency</p>
+
+        <div class="stats-container">
+            <div class="stat-box" style="--accent-glow: rgba(59, 130, 246, 0.45);">
+                <div class="stat-visual-wrap">
+                    <svg class="progress-ring" width="80" height="80">
+                        <circle class="progress-ring-bg" stroke="rgba(51, 65, 85, 0.6)" stroke-width="6"
+                            fill="transparent" r="32" cx="40" cy="40" />
+                        <circle class="progress-ring-circle" stroke="#3b82f6" stroke-width="6" stroke-dasharray="201.06"
+                            stroke-dashoffset="201.06" data-percent="85" fill="transparent" r="32" cx="40" cy="40" />
+                    </svg>
+                    <div class="stat-icon-center">
+                        <i class="fa-solid fa-list-check" style="color: #3b82f6;"></i>
+                    </div>
+                </div>
+                <div class="stat-data">
+                    <h3 class="stat-number" data-target="8">0</h3>
+                    <p class="stat-label">Projects Built</p>
+                    <span class="stat-pill"><i class="fa-solid fa-circle-check"></i> Production & Clones</span>
+                </div>
+            </div>
+
+            <div class="stat-box" style="--accent-glow: rgba(56, 189, 248, 0.45);">
+                <div class="stat-visual-wrap">
+                    <svg class="progress-ring" width="80" height="80">
+                        <circle class="progress-ring-bg" stroke="rgba(51, 65, 85, 0.6)" stroke-width="6"
+                            fill="transparent" r="32" cx="40" cy="40" />
+                        <circle class="progress-ring-circle" stroke="#38bdf8" stroke-width="6" stroke-dasharray="201.06"
+                            stroke-dashoffset="201.06" data-percent="90" fill="transparent" r="32" cx="40" cy="40" />
+                    </svg>
+                    <div class="stat-icon-center">
+                        <i class="fa-solid fa-award" style="color: #38bdf8;"></i>
+                    </div>
+                </div>
+                <div class="stat-data">
+                    <h3 class="stat-number" data-target="7">0</h3>
+                    <p class="stat-label">Certifications Earned</p>
+                    <span class="stat-pill"><i class="fa-solid fa-shield-halved"></i> KnowledgeGate & GCG</span>
+                </div>
+            </div>
+
+            <div class="stat-box streak-stat" style="--accent-glow: rgba(249, 115, 22, 0.45);">
+                <div class="stat-visual-wrap">
+                    <div class="flame-pulse-bg"></div>
+                    <div class="stat-icon-center flame-icon-wrap">
+                        <i class="fa-solid fa-fire flame-icon"></i>
+                    </div>
+                </div>
+                <div class="stat-data">
+                    <h3 class="stat-number" data-target="100">0</h3>
+                    <p class="stat-label">Hours Active Coding</p>
+                    <span class="stat-pill flame-pill"><i class="fa-solid fa-bolt"></i> MERN & DSA Streak</span>
+                </div>
+            </div>
+
+            <div class="stat-box" style="--accent-glow: rgba(34, 197, 94, 0.45);">
+                <div class="stat-visual-wrap">
+                    <svg class="progress-ring" width="80" height="80">
+                        <circle class="progress-ring-bg" stroke="rgba(51, 65, 85, 0.6)" stroke-width="6"
+                            fill="transparent" r="32" cx="40" cy="40" />
+                        <circle class="progress-ring-circle" stroke="#22c55e" stroke-width="6" stroke-dasharray="201.06"
+                            stroke-dashoffset="201.06" data-percent="100" fill="transparent" r="32" cx="40" cy="40" />
+                    </svg>
+                    <div class="stat-icon-center">
+                        <i class="fa-solid fa-mobile-screen-button" style="color: #22c55e;"></i>
+                    </div>
+                </div>
+                <div class="stat-data">
+                    <h3 class="stat-number" data-target="100">0</h3>
+                    <p class="stat-label">% Responsive Layout</p>
+                    <span class="stat-pill"><i class="fa-solid fa-arrows-to-eye"></i> Cross-Device Tested</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 7. CERTIFICATES & LIGHTBOX SECTION         -->
+    <!-- ========================================== -->
+    <section id="certificates" class="certificates">
+        <div class="section-title-wrap" data-watermark="VERIFIED">
+            <span class="section-pill">// 05. CREDENTIALS</span>
+            <h2>Certifications</h2>
+        </div>
+        <p class="section-subtitle">Verified credentials validating technical discipline & problem solving</p>
+        
+        <div class="certificates-container">
+
+            <div class="cert-card" data-index="3">
+                <div class="cert-img-box" onclick="openDynamicModal(3)">
+                    <img src="assets/apna-college-cert.png" alt="Apna College Full Stack Web Development Certificate"
+                        onerror="this.src='https://via.placeholder.com/400x250?text=Apna+College+Certificate'">
+                    <span class="cert-verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
+                    <span class="cert-score-badge">Delta Cohort</span>
+                    <div class="cert-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Inspect Certificate</span>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-header-meta">
+                        <h3>Full Stack Web Dev</h3>
+                        <span class="cert-date">Dec 2026</span>
+                    </div>
+                    <p class="cert-issuer"><i class="fa-solid fa-building-columns"></i> Apna College (Delta)</p>
+
+                    <div class="credential-box">
+                        <span class="cred-label">Credential ID:</span>
+                        <code class="cred-id">6b363553743a41e9d0078bec</code>
+                        <button class="copy-cred-btn" onclick="copyCredId('6b363553743a41e9d0078bec', this)"
+                            title="Copy Credential ID">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <div class="cert-card-actions">
+                        <button class="cert-action-btn primary" onclick="openDynamicModal(3)">
+                            <i class="fa-regular fa-eye"></i> Quick View
+                        </button>
+                        <a href="assets/Apna College Certificate.pdf" target="_blank" class="cert-action-btn secondary">
+                            <i class="fa-solid fa-file-pdf"></i> Open PDF
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cert-card" data-index="0">
+                <div class="cert-img-box" onclick="openDynamicModal(0)">
+                    <img src="assets/c-cert.png" alt="C Programming Certificate"
+                        onerror="this.src='https://via.placeholder.com/400x250?text=C+Certificate+Image'">
+                    <span class="cert-verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
+                    <span class="cert-score-badge">Score: 77%</span>
+                    <div class="cert-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Inspect Certificate</span>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-header-meta">
+                        <h3>C Programming</h3>
+                        <span class="cert-date">Oct 2025</span>
+                    </div>
+                    <p class="cert-issuer"><i class="fa-solid fa-building-columns"></i> KnowledgeGate</p>
+
+                    <div class="credential-box">
+                        <span class="cred-label">Credential ID:</span>
+                        <code class="cred-id">KG-CP-2025-077</code>
+                        <button class="copy-cred-btn" onclick="copyCredId('KG-CP-2025-077', this)"
+                            title="Copy Credential ID">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <div class="cert-card-actions">
+                        <button class="cert-action-btn primary" onclick="openDynamicModal(0)">
+                            <i class="fa-regular fa-eye"></i> Quick View
+                        </button>
+                        <a href="https://www.knowledgegate.in/" target="_blank" class="cert-action-btn secondary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Verify
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cert-card" data-index="1">
+                <div class="cert-img-box" onclick="openDynamicModal(1)">
+                    <img src="assets/java-cert.png" alt="Complete Java Certificate"
+                        onerror="this.src='https://via.placeholder.com/400x250?text=Java+Certificate+Image'">
+                    <span class="cert-verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
+                    <span class="cert-score-badge">Score: 95%</span>
+                    <div class="cert-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Inspect Certificate</span>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-header-meta">
+                        <h3>Complete Java</h3>
+                        <span class="cert-date">Dec 2025</span>
+                    </div>
+                    <p class="cert-issuer"><i class="fa-solid fa-building-columns"></i> KnowledgeGate</p>
+
+                    <div class="credential-box">
+                        <span class="cred-label">Credential ID:</span>
+                        <code class="cred-id">KG-JAVA-2025-095</code>
+                        <button class="copy-cred-btn" onclick="copyCredId('KG-JAVA-2025-095', this)"
+                            title="Copy Credential ID">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <div class="cert-card-actions">
+                        <button class="cert-action-btn primary" onclick="openDynamicModal(1)">
+                            <i class="fa-regular fa-eye"></i> Quick View
+                        </button>
+                        <a href="https://www.knowledgegate.in/" target="_blank" class="cert-action-btn secondary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Verify
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cert-card" data-index="2">
+                <div class="cert-img-box" onclick="openDynamicModal(2)">
+                    <img src="assets/medha-cert.png" alt="Medha Workshop Certificate"
+                        onerror="this.src='https://via.placeholder.com/400x250?text=Medha+Certificate+Image'">
+                    <span class="cert-verified-badge"><i class="fa-solid fa-circle-check"></i> Verified</span>
+                    <span class="cert-score-badge">Workshop</span>
+                    <div class="cert-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Inspect Certificate</span>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <div class="cert-header-meta">
+                        <h3>Career Workshop</h3>
+                        <span class="cert-date">Dec 2025</span>
+                    </div>
+                    <p class="cert-issuer"><i class="fa-solid fa-building-columns"></i> Medha Career Center (GCG)</p>
+
+                    <div class="credential-box">
+                        <span class="cred-label">Credential ID:</span>
+                        <code class="cred-id">MEDHA-GCG-2025</code>
+                        <button class="copy-cred-btn" onclick="copyCredId('MEDHA-GCG-2025', this)"
+                            title="Copy Credential ID">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <div class="cert-card-actions">
+                        <button class="cert-action-btn primary" onclick="openDynamicModal(2)">
+                            <i class="fa-regular fa-eye"></i> Quick View
+                        </button>
+                        <a href="https://medha.org.in/" target="_blank" class="cert-action-btn secondary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Verify
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Modal Box -->
+    <div id="certModal" class="cert-modal" onclick="closeModalOnOutsideClick(event)">
+        <div class="modal-card-wrapper">
+            <span class="close-modal" onclick="closeModal()" title="Close">&times;</span>
+
+            <button class="modal-nav-btn prev-btn" onclick="navigateModal(-1)" title="Previous">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="modal-nav-btn next-btn" onclick="navigateModal(1)" title="Next">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <div class="modal-media">
+                <img id="modalImg" src="" alt="Certificate Preview">
+            </div>
+
+            <div class="modal-details">
+                <div class="modal-info-left">
+                    <h3 id="modalCaption">Certificate Name</h3>
+                    <p id="modalSub"><i class="fa-solid fa-shield-halved"></i> Verified Credential</p>
+                </div>
+                <div class="modal-actions-right">
+                    <a id="modalDownloadBtn" href="" download class="modal-cta-btn download-btn">
+                        <i class="fa-solid fa-download"></i> Download HD
+                    </a>
+                    <a id="modalVerifyBtn" href="#" target="_blank" class="modal-cta-btn verify-btn">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Verify Portal
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 8. FEATURED PROJECTS SECTION               -->
+    <!-- ========================================== -->
+    <section id="projects" class="projects">
+        <div class="section-title-wrap" data-watermark="WORKS">
+            <span class="section-pill">// 06. PORTFOLIO SHOWCASE</span>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="project-filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="clone">UI Clones</button>
+            <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+            <button class="filter-btn" data-filter="frontend">Frontend Apps</button>
+        </div>
+
+        <div class="projects-container">
+            <!-- Project: StayNest (Full-Stack Vacation Rental Platform) -->
+            <div class="project-card tilt-card" data-category="frontend">
+                <div class="project-img">
+                    <img src="assets/staynest.png" alt="StayNest Full-Stack Vacation Rental Platform"
+                        onerror="this.src='https://images.unsplash.com/photo-1501183638710-841dd1904471?w=500&auto=format&fit=crop&q=80'">
+                    <span class="project-badge live-badge"><i class="fa-solid fa-circle"></i> Live Production</span>
+                    <div class="project-overlay">
+                        <span><i class="fa-solid fa-server"></i> MVC Full-Stack App</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header-top">
+                        <h3>StayNest</h3>
+                        <span class="project-type-tag">Full-Stack</span>
+                    </div>
+                    <p>Production-ready vacation rental platform built with MVC architecture, Passport.js auth, MongoDB Atlas sessions, Cloudinary uploads, interactive Mapbox maps, reviews, wishlists & trips.</p>
+                    <div class="tech-tags">
+                        <span><i class="fa-brands fa-node-js"></i> Node.js</span>
+                        <span><i class="fa-solid fa-server"></i> Express</span>
+                        <span><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                        <span><i class="fa-solid fa-map-location-dot"></i> Mapbox</span>
+                        <span><i class="fa-solid fa-cloud"></i> Cloudinary</span>
+                        <span><i class="fa-solid fa-cloud-arrow-up"></i> Render</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://staynest-qff4.onrender.com" class="project-btn" target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/farhananjum-dev/StayNest" class="project-btn outline"
+                            target="_blank">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 1: Personal Portfolio -->
+            <div class="project-card tilt-card" data-category="frontend">
+                <div class="project-img">
+                    <img src="assets/portfolio.png" alt="Personal Portfolio">
+                    <span class="project-badge live-badge"><i class="fa-solid fa-circle"></i> Live Production</span>
+                    <div class="project-overlay">
+                        <span><i class="fa-solid fa-code"></i> Modern UI/UX</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header-top">
+                        <h3>Personal Portfolio</h3>
+                        <span class="project-type-tag">Portfolio</span>
+                    </div>
+                    <p>Built using semantic HTML5, modern CSS Flexbox/Grid, and responsive interactive elements.</p>
+                    <div class="tech-tags">
+                        <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                        <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                        <span><i class="fa-brands fa-js"></i> JS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://farhananjum-dev.netlify.app/" class="project-btn" target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/farhananjum-dev/personal-portfolio.git" class="project-btn outline"
+                            target="_blank">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: React Todo App (Newly Added) -->
+            <div class="project-card tilt-card" data-category="frontend">
+                <div class="project-img">
+                    <img src="assets/todo.png" alt="React Todo App"
+                        onerror="this.src='https://images.unsplash.com/photo-1540350394557-8d14678e7f91?w=500&auto=format&fit=crop&q=80'">
+                    <span class="project-badge live-badge"><i class="fa-solid fa-circle"></i> Live App</span>
+                    <div class="project-overlay">
+                        <span><i class="fa-solid fa-code"></i> Interactive App</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header-top">
+                        <h3>React Todo App</h3>
+                        <span class="project-type-tag">React App</span>
+                    </div>
+                    <p>A dynamic task management application built using React functional components, hooks, and state
+                        management.</p>
+                    <div class="tech-tags">
+                        <span><i class="fa-brands fa-react"></i> React</span>
+                        <span><i class="fa-brands fa-js"></i> Redux</span>
+                        <span><i class="fa-solid fa-bolt"></i> Vite</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://farhan-react-todo.netlify.app/" class="project-btn" target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/farhananjum-dev" class="project-btn outline" target="_blank">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Amazon Clone -->
+            <div class="project-card tilt-card" data-category="ecommerce clone">
+                <div class="project-img">
+                    <img src="assets/amazon2.png" alt="Amazon Clone">
+                    <span class="project-badge ui-badge"><i class="fa-solid fa-layer-group"></i> UI Clone</span>
+                    <div class="project-overlay">
+                        <span><i class="fa-solid fa-cart-shopping"></i> E-Commerce Architecture</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header-top">
+                        <h3>Amazon Clone</h3>
+                        <span class="project-type-tag">E-Commerce</span>
+                    </div>
+                    <p>Built a responsive e-commerce web platform interface inspired by Amazon's multi-layout design.
+                    </p>
+                    <div class="tech-tags">
+                        <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                        <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                        <span><i class="fa-solid fa-mobile-screen"></i> Responsive</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn" target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/farhananjum-dev/amazon-clone.git" class="project-btn outline"
+                            target="_blank">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Blinkit Clone -->
+            <div class="project-card tilt-card" data-category="ecommerce clone">
+                <div class="project-img">
+                    <img src="assets/blinkit.png" alt="Blinkit Clone">
+                    <span class="project-badge ui-badge"><i class="fa-solid fa-layer-group"></i> UI Clone</span>
+                    <div class="project-overlay">
+                        <span><i class="fa-solid fa-bolt"></i> Quick Commerce UI</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header-top">
+                        <h3>Blinkit Clone</h3>
+                        <span class="project-type-tag">Quick Delivery</span>
+                    </div>
+                    <p>Built a fast, modern grocery delivery UI interface inspired by Blinkit with modular category
+                        layouts.</p>
+                    <div class="tech-tags">
+                        <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                        <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                        <span><i class="fa-solid fa-table-cells-large"></i> Grid Layout</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn" target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/farhananjum-dev/blinkit-clone.git" class="project-btn outline"
+                            target="_blank">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: Netflix Clone -->
+            <div class="project-card tilt-card" data-category="clone frontend">
+                <div class="project-img">
+                    <img src="assets/netflix2.png" alt="Netflix Clone">
+                    <span class="project-badge ui-badge"><i class="fa-solid fa-layer-group"></i> UI Clone</span>
+                    <div class="project-overlay">
+                        <span><i class="fa-solid fa-film"></i> OTT Media UI</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header-top">
+                        <h3>Netflix Clone</h3>
+                        <span class="project-type-tag">Streaming</span>
+                    </div>
+                    <p>Built a responsive media streaming platform interface inspired by Netflix's high-contrast dark
+                        theme.</p>
+                    <div class="tech-tags">
+                        <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                        <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                        <span><i class="fa-solid fa-film"></i> Media UI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn" target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/farhananjum-dev/netflix-clone.git" class="project-btn outline"
+                            target="_blank">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6: Wedding Invitation Web App (Placed Last) -->
+            <div class="project-card tilt-card" data-category="frontend">
+                <div class="project-img">
+                    <img src="assets/wedding.png" alt="Digital Wedding Invitation"
+                        onerror="this.src='https://images.unsplash.com/photo-1519741497674-611481863552?w=500&auto=format&fit=crop&q=80'">
+                    <span class="project-badge ui-badge"><i class="fa-solid fa-layer-group"></i> UI Clone</span>
+                    <div class="project-overlay">
+                        <span><i class="fa-solid fa-heart"></i> Interactive Experience</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header-top">
+                        <h3>Wedding Invitation</h3>
+                        <span class="project-type-tag">Web App</span>
+                    </div>
+                    <p>An elegant and interactive digital wedding invitation crafted with modern UI animations, smooth
+                        navigation, and responsive mobile-first aesthetics.</p>
+                    <div class="tech-tags">
+                        <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                        <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                        <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                        <span><i class="fa-solid fa-mobile-screen"></i> Responsive</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-btn" target="_blank">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/farhananjum-dev" class="project-btn outline" target="_blank">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 9. CONTACT SECTION (SPLIT-GRID 2-COLUMN)   -->
+    <!-- ========================================== -->
+    <section id="contact" class="contact">
+        <div class="section-title-wrap" data-watermark="CONNECT">
+            <span class="section-pill">// 07. GET IN TOUCH</span>
+            <h2>Get In Touch</h2>
+        </div>
+        <p class="section-subtitle">I am actively open to internship opportunities, tech collaborations, and networking.
+            Let's discuss technology and web engineering!</p>
+
+        <div class="contact-split-container">
+            <!-- Left Column: Direct Info Cards & Channels -->
+            <div class="contact-info-col">
+                <div class="contact-status-card">
+                    <div class="status-pulse-wrap">
+                        <span class="pulse-dot"></span>
+                        <span class="status-title">Available for Opportunities</span>
+                    </div>
+                    <p class="status-desc">Currently open for full-time internships, freelance projects, and open-source
+                        collaborations.</p>
+                    <div class="response-time-badge">
+                        <i class="fa-regular fa-clock"></i> Response time: &lt; 12 hours
+                    </div>
+                </div>
+
+                <!-- Contact Channels Grid -->
+                <div class="contact-channels">
+                    <!-- Email Card -->
+                    <div class="channel-card">
+                        <div class="channel-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="channel-details">
+                            <span class="channel-label">EMAIL ME</span>
+                            <a href="mailto:mdfarhananjum596@gmail.com"
+                                class="channel-value">mdfarhananjum596@gmail.com</a>
+                        </div>
+                        <button class="channel-copy-btn" onclick="copyContactDetail('mdfarhananjum596@gmail.com', this)"
+                            title="Copy Email">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <!-- Location Card -->
+                    <div class="channel-card">
+                        <div class="channel-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="channel-details">
+                            <span class="channel-label">LOCATION</span>
+                            <span class="channel-value">Gaya, Bihar, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Connect Bar -->
+                <div class="contact-social-wrap">
+                    <span class="social-lead">Find me across the web:</span>
+                    <div class="social-links">
+                        <a href="https://github.com/farhananjum-dev" target="_blank" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/md-farhan-anjum-32b99a363/" target="_blank"
+                            title="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.instagram.com/iamfrn07/" target="_blank" title="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://x.com/MdFarhanAnjum07" target="_blank" title="X (Twitter)">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Interactive Glassmorphism Form -->
+            <div class="contact-form-col">
+                <form class="contact-form-modern" id="contactForm">
+                    <!-- Web3Forms API Access Key -->
+                    <input type="hidden" name="access_key" value="54008bd8-68fb-419f-a8e6-982ecf98f705">
+
+                    <div class="form-header-badge">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Send a Direct Message</span>
+                    </div>
+
+                    <div class="form-row-dual">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name <span>*</span></label>
+                            <div class="input-with-icon">
+                                <i class="fa-regular fa-user"></i>
+                                <input type="text" id="contact-name" name="name" placeholder="Farhan Anjum" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Your Email <span>*</span></label>
+                            <div class="input-with-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" id="contact-email" name="email" placeholder="name@example.com"
+                                    required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-subject">Subject <span>*</span></label>
+                        <div class="input-with-icon">
+                            <i class="fa-regular fa-bookmark"></i>
+                            <input type="text" id="contact-subject" name="subject"
+                                placeholder="Internship Opportunity / Project Inquiry" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Message <span>*</span></label>
+                        <div class="input-with-icon textarea-icon">
+                            <i class="fa-regular fa-comment-dots"></i>
+                            <textarea id="contact-message" name="message" rows="5"
+                                placeholder="Tell me about your project, idea, or role..." required></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-send-btn" id="submitBtn">
+                        <span>Send Message</span> <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                    <p class="form-status" id="formStatus"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 10. MODERN 3-COLUMN TECH FOOTER           -->
+    <!-- ========================================== -->
+    <footer class="modern-footer">
+        <div class="footer-top">
+            <!-- Col 1: Brand & Pitch -->
+            <div class="footer-col brand-col">
+                <div class="footer-logo">FA<span>.</span></div>
+                <p class="footer-bio">
+                    BSc IT student & aspiring Full-Stack Developer focused on building practical web projects,
+                    strengthening problem-solving skills, and growing through continuous learning.
+                </p>
+                <div class="footer-status-pill">
+                    <span class="footer-pulse-dot"></span>
+                    <span>Available for Internships & Projects</span>
+                </div>
+            </div>
+
+            <!-- Col 2: Quick Navigation -->
+            <div class="footer-col nav-col">
+                <h4 class="footer-col-title">Navigation</h4>
+                <div class="footer-nav-grid">
+                    <ul>
+                        <li><a href="#hero"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+                        <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About Me</a></li>
+                        <li><a href="#education"><i class="fa-solid fa-angle-right"></i> Education</a></li>
+                        <li><a href="#skills"><i class="fa-solid fa-angle-right"></i> Skills</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="#certificates"><i class="fa-solid fa-angle-right"></i> Certificates</a></li>
+                        <li><a href="#projects"><i class="fa-solid fa-angle-right"></i> Projects</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+                        <li><a href="assets/Professional Modern CV Resume (Farhan).pdf" download><i
+                                    class="fa-solid fa-arrow-down-to-bracket"></i> Resume</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Col 3: Direct Connect & Social Profiles -->
+            <div class="footer-col connect-col">
+                <h4 class="footer-col-title">Let's Connect</h4>
+                <p class="footer-connect-desc">Feel free to reach out for internships, projects, tech discussions, or
+                    collaboration.</p>
+
+                <div class="footer-quick-contacts">
+                    <a href="mailto:mdfarhananjum596@gmail.com" class="footer-contact-link">
+                        <i class="fa-regular fa-envelope"></i> mdfarhananjum596@gmail.com
+                    </a>
+                </div>
+
+                <div class="footer-social-links">
+                    <a href="https://github.com/farhananjum-dev" target="_blank" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/md-farhan-anjum-32b99a363/" target="_blank" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.instagram.com/iamfrn07/" target="_blank" title="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://x.com/MdFarhanAnjum07" target="_blank" title="X (Twitter)">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p class="copyright-text">
+                    &copy; 2026 <strong>Md Farhan Anjum</strong>. All rights reserved.
+                </p>
+                <p class="built-with-text">
+                    Crafted with <span class="heart-pulse"><i class="fa-solid fa-heart"></i></span>
+                    by <strong>FRN</strong> using Semantic HTML5, Modern CSS & JavaScript
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript File -->
+    <script src="script.js"></script>
+</body>
+
+</html>
