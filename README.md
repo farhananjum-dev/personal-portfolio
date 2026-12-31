@@ -23,3 +23,15 @@ https://farhananjum.netlify.app
 
 <img width="1899" height="911" alt="Screenshot 2026-05-25 220146" src="https://github.com/user-attachments/assets/c72854e3-06f8-4ff3-a0d7-6a7ce18ab58e" />
 
+---
+
+## 👨‍💻 Author
+
+**Md Farhan Anjum**  
+*Learn. Build. Solve. Repeat.*
+
+- 🌐 Portfolio: [farhananjum-dev.netlify.app](https://farhananjum-dev.netlify.app)
+- 💼 LinkedIn: [linkedin.com/in/md-farhan-anjum-32b99a363](https://www.linkedin.com/in/md-farhan-anjum-32b99a363)
+- 🐙 GitHub: [github.com/farhananjum-dev](https://github.com/farhananjum-dev)
+- 🐦 X (Twitter): [@MdFarhanAnjum07](https://x.com/MdFarhanAnjum07)
+- 📸 Instagram: [@iamfrn07](https://instagram.com/iamfrn07)
